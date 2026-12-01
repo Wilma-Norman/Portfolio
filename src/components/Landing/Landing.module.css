@@ -23,8 +23,8 @@
 
 .text { 
   width: 700px;
-  color: #B8B0A8;
-  font-size: 1.2rem;
+  color: #F5F0E8;
+  font-size: 1rem;
 }
 
 @media (max-width: 1440px) {
