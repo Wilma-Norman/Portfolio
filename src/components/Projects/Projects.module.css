@@ -32,6 +32,12 @@
   line-height: 1.6;
 }
 
+.descriptionText {
+  max-width: 750px;
+  line-height: 1.6;
+  color: #F97316;
+}
+
 .omg {
   display: flex;
   flex-wrap: wrap;

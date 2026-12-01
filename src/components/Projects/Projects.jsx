@@ -18,6 +18,7 @@ return(
       Each one has given me the opportunity to explore new
       technologies, solve problems and grow as a developer.
     </p>
+    <p className={styles.descriptionText}>Click on the images to visit the live projects. You can also select the buttons to learn more about each project and watch videos showcasing some of its features.</p>
   </div>
     <div className={styles.omg}>
         <div className={styles.sectionwrapper}>
